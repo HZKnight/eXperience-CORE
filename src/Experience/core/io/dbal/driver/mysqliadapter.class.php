@@ -49,7 +49,7 @@
      * Adapter per MySqli
      *
      * @author  lucliscio <lucliscio@h0model.org>
-     * @version 1.0.0
+     * @version 1.0.3
      * @copyright &copy;2026 HZKnight
      * @license http://www.gnu.org/licenses/agpl-3.0.html GNU/AGPL3
      * @package eXperience
