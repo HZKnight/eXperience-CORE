@@ -65,7 +65,7 @@ class MysqliAdapterTest extends TestCase
     public function testExecuteAndFetch(): void
     {
         $adapter = $this->createAdapter();
-        var_dump($adapter);
+        
         // Eseguiamo query reali per coprire i metodi della classe
         $adapter->execute("INSERT INTO exp_test_table (val) VALUES (?)", ['s', 'hello']);
         $rows = $adapter->fetchAll("SELECT * FROM exp_test_table");
@@ -348,7 +348,7 @@ class MysqliAdapterTest extends TestCase
     public function testEscapeString(): void
     {
         $this->adapter = $this->getConnectedAdapter();
-
+        
         $escaped = $this->adapter->escape("O'Reilly & \"Co\"");
         $this->assertStringContainsString("O\'Reilly", $escaped);
     }
