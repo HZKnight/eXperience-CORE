@@ -130,7 +130,7 @@ class MysqliAdapterTest extends TestCase
                 return match ($key) {
                     'db.host', 'host'                   => '127.0.0.1',
                     'db.user', 'user'                   => 'root',
-                    'db.pass', 'pass'                   => 'root',
+                    'db.pass', 'pass'                   => '',
                     'db.dbname', 'dbname'               => 'test_db',
                     'db.port', 'port'                   => 3306,
                     'db.tbprefix', 'db.dbprefix', 
