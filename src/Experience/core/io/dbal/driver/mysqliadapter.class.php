@@ -136,10 +136,10 @@
          * @param array $params I parametri da bindare alla query
          * @return \mysqli_stmt La statement eseguita, da cui è possibile ottenere risultati o il numero di righe interessate
          */
-        private function doexecute(string $sql, ?array $params = []): \mysqli_stmt {
+        private function doexecute(string $sql, ?array $params = []): \mysqli_stmt|false {
             if (!isset($this->connection)) {
                 $this->error = self::NO_CONNECTION_ERROR;
-                return null;
+                return false;
             }
             
             $stmt = $this->connection->prepare($sql);
