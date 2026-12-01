@@ -163,7 +163,7 @@
         public function execute(string $sql, ?array $params = []): int|false {
             try {
                 $stmt = $this->doexecute($sql, $params);
-                var_dump($stmt);
+                if(!$stmt) return false;
                 return $stmt->affected_rows;
             } catch (\Exception $e) {
                 $this->error = !$this->connection ? self::NO_CONNECTION_ERROR . $e->getMessage() : $e->getMessage();
