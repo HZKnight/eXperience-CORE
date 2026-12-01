@@ -137,6 +137,11 @@
          * @return \mysqli_stmt La statement eseguita, da cui è possibile ottenere risultati o il numero di righe interessate
          */
         private function doexecute(string $sql, ?array $params = []): \mysqli_stmt {
+            if (!isset($this->connection)) {
+                $this->error = self::NO_CONNECTION_ERROR;
+                return null;
+            }
+            
             $stmt = $this->connection->prepare($sql);
             
             if (!empty($params)) {
@@ -248,7 +253,7 @@
          */
         public function lastInsertId() {
             try {
-                if (!$this->connection) {
+                if (!isset($this->connection)) {
                     $this->error = self::NO_CONNECTION_ERROR;
                     return null;
                 }
