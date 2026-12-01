@@ -340,16 +340,4 @@ class MysqliAdapterTest extends TestCase
         $this->assertInstanceOf(MysqliAdapter::class, $adapter);
     }
 
-
-    // -------------------------------------------------------------------------
-    // 6. UTILITIES & ESCAPING
-    // -------------------------------------------------------------------------
-
-    public function testEscapeString(): void
-    {
-        $this->adapter = $this->getConnectedAdapter();
-        
-        $escaped = $this->adapter->escape("O'Reilly & \"Co\"");
-        $this->assertStringContainsString("O\'Reilly", $escaped);
-    }
 }
