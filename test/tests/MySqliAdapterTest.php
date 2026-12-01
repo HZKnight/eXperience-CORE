@@ -23,8 +23,8 @@ class MysqliAdapterTest extends TestCase
 
         $this->dbConfig = [
             'host'     => $host,
-            'user'     => getenv('DB_USER') ?: 'root',
-            'pass'     => getenv('DB_PASS') !== false ? getenv('DB_PASS') : 'root',
+            'uname'     => getenv('DB_USER') ?: 'root',
+            'passwd'     => getenv('DB_PASS') !== false ? getenv('DB_PASS') : 'root',
             'dbname'   => getenv('DB_NAME') ?: 'test_db',
             'port'     => (int)(getenv('DB_PORT') ?: 3306),
             'tbprefix' => 'exp_',
@@ -35,8 +35,8 @@ class MysqliAdapterTest extends TestCase
         // Creiamo la struttura minima della tabella di test sul DB reale
         $conn = @mysqli_connect(
             $this->dbConfig['host'],
-            $this->dbConfig['user'],
-            $this->dbConfig['pass'],
+            $this->dbConfig['uname'],
+            $this->dbConfig['passwd'],
             $this->dbConfig['dbname'],
             $this->dbConfig['port']
         );
@@ -129,8 +129,8 @@ class MysqliAdapterTest extends TestCase
             ->willReturnCallback(function (string $key, $default = '') {
                 return match ($key) {
                     'db.host', 'host'                   => '127.0.0.1',
-                    'db.user', 'user'                   => 'root',
-                    'db.pass', 'pass'                   => '',
+                    'db.uname', 'uname'                   => 'root',
+                    'db.passwd', 'passwd'                   => '',
                     'db.dbname', 'dbname'               => 'test_db',
                     'db.port', 'port'                   => 3306,
                     'db.tbprefix', 'db.dbprefix', 
