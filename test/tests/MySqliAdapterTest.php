@@ -23,9 +23,9 @@ class MysqliAdapterTest extends TestCase
 
         $this->dbConfig = [
             'host'     => $host,
-            'uname'     => getenv('DB_USER') ?: 'root',
-            'passwd'     => getenv('DB_PASS') !== false ? getenv('DB_PASS') : 'root',
-            'dbname'   => getenv('DB_NAME') ?: 'test_db',
+            'uname'    => getenv('DB_USER') ?: 'root',
+            'passwd'   => getenv('DB_PASS') !== false ? getenv('DB_PASS') : 'root',
+            'db'       => getenv('DB_NAME') ?: 'test_db',
             'port'     => (int)(getenv('DB_PORT') ?: 3306),
             'tbprefix' => 'exp_',
             'dbprefix' => 'exp_',
@@ -37,7 +37,7 @@ class MysqliAdapterTest extends TestCase
             $this->dbConfig['host'],
             $this->dbConfig['uname'],
             $this->dbConfig['passwd'],
-            $this->dbConfig['dbname'],
+            $this->dbConfig['db'],
             $this->dbConfig['port']
         );
 
@@ -130,9 +130,9 @@ class MysqliAdapterTest extends TestCase
             ->willReturnCallback(function (string $key, $default = '') {
                 return match ($key) {
                     'db.host', 'host'                   => '127.0.0.1',
-                    'db.uname', 'uname'                   => 'root',
-                    'db.passwd', 'passwd'                   => '',
-                    'db.dbname', 'dbname'               => 'test_db',
+                    'db.uname', 'uname'                 => 'root',
+                    'db.passwd', 'passwd'               => '',
+                    'db.db', 'db'                       => 'test_db',
                     'db.port', 'port'                   => 3306,
                     'db.tbprefix', 'db.dbprefix', 
                     'db.prefix', 'tbprefix', 
