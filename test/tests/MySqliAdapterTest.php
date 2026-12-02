@@ -65,9 +65,9 @@ class MysqliAdapterTest extends TestCase
     public function testExecuteAndFetch(): void
     {
         $adapter = $this->createAdapter();
-        var_dump($adapter);
+        
         // Eseguiamo query reali per coprire i metodi della classe
-        $adapter->execute("INSERT INTO exp_test_table (val) VALUES (?)", ['s', 'hello']);
+        $adapter->execute("INSERT INTO exp_test_table (val) VALUES (?)", ['hello']);
         var_dump($adapter);
         $rows = $adapter->fetchAll("SELECT * FROM exp_test_table");
         
