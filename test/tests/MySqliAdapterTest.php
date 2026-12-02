@@ -68,7 +68,6 @@ class MysqliAdapterTest extends TestCase
         
         // Eseguiamo query reali per coprire i metodi della classe
         $adapter->execute("INSERT INTO exp_test_table (val) VALUES (?)", ['hello']);
-        var_dump($adapter);
         $rows = $adapter->fetchAll("SELECT * FROM exp_test_table");
         
         $this->assertNotEmpty($rows);
@@ -152,9 +151,9 @@ class MysqliAdapterTest extends TestCase
     public function testConnectFailureWithInvalidCredentials(): void
     {
         $invalidConfig = array_merge($this->dbConfig, [
-            'host' => '127.0.0.1',
-            'user' => 'invalid_user_xyz_99',
-            'pass' => 'wrong_password_123'
+            'host'   => '127.0.0.1',
+            'uname'  => 'invalid_user_xyz_99',
+            'passwd' => 'wrong_password_123'
         ]);
 
         $adapter = new MysqliAdapter($invalidConfig);
