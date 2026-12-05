@@ -133,8 +133,8 @@ class MysqliAdapterTest extends TestCase
                     'db.passwd', 'passwd'               => '',
                     'db.db', 'db'                       => 'test_db',
                     'db.port', 'port'                   => 3306,
-                    'db.tbprefix', 'db.dbprefix', 
-                    'db.prefix', 'tbprefix', 
+                    'db.tbprefix', 'db.dbprefix',
+                    'db.prefix', 'tbprefix',
                     'dbprefix', 'prefix'                => 'exp_',
                     default                             => is_string($default) ? $default : ''
                 };
@@ -332,7 +332,7 @@ class MysqliAdapterTest extends TestCase
                 'db.dbname', 'dbname' => 'test_db',
                 'db.port', 'port' => 3306,
                 'db.tbprefix', 'tbprefix', 'dbprefix', 'prefix' => 'exp_',
-                default => ''
+                default => $default
             };
         });
 

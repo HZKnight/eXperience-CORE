@@ -67,10 +67,16 @@ class EAutoloader{
 
     public function __construct(){
 
-        putenv("ECORE=v0.2.3-Alfa");
-
         //Path definitions
         $_SESSION["experience_path"] = __DIR__.DIRECTORY_SEPARATOR;
+
+        $version = "none";
+        $version_file = $_SESSION["experience_path"]."version";
+        if(file_exists($version_file)){
+            $version = substr(file_get_contents($version_file), 1);
+        }
+
+        putenv("ECORE=$version");
 
         $this->ebasePath = $_SESSION["experience_path"]."Experience";
         $this->evendorPath = $this->ebasePath.DIRECTORY_SEPARATOR."vendor";

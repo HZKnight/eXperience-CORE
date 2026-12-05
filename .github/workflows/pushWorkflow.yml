@@ -41,7 +41,17 @@ jobs:
     - name: Install Dependencies
       run: |
         composer require --dev phpunit/phpunit:"^11.3" --no-progress --prefer-dist
+        composer require --dev phpstan/phpstan --no-progress --prefer-dist
         composer install --prefer-dist --no-progress
+
+    # CONTROLLO SICUREZZA DIPENDENZE ---
+    - name: Check for vulnerable dependencies (Composer Audit)
+      run: composer audit
+
+    # ANALISI STATICA DI SICUREZZA (PHPStan)
+    # (Se non hai ancora PHPStan, puoi installarlo come dipendete dev: composer require --dev phpstan/phpstan)
+    - name: Run PHPStan Static Analysis
+      run: vendor/bin/phpstan analyse src --level=max
 
     # Esegui i test passando le credenziali del DB di test via env
     - name: Run PHPUnit Tests
