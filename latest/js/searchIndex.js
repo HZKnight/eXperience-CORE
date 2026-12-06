@@ -126,51 +126,6 @@ Search.appendIndex(
             "summary": "",
             "url": "classes/Experience-Core-Exceptions-EException.html#property_name"
         },                {
-            "fqsen": "\\Experience\\Core\\Exceptions\\IException",
-            "name": "IException",
-            "summary": "Interfaccia\u0020generica\u0020per\u0020le\u0020eccezioni\u0020basata\u0020sulla\u0020interfaccia\nprevista\u0020dal\u0020linguaggio\u0020PHP",
-            "url": "classes/Experience-Core-Exceptions-IException.html"
-        },                {
-            "fqsen": "\\Experience\\Core\\Exceptions\\IException\u003A\u003AgetMessage\u0028\u0029",
-            "name": "getMessage",
-            "summary": "",
-            "url": "classes/Experience-Core-Exceptions-IException.html#method_getMessage"
-        },                {
-            "fqsen": "\\Experience\\Core\\Exceptions\\IException\u003A\u003AgetCode\u0028\u0029",
-            "name": "getCode",
-            "summary": "",
-            "url": "classes/Experience-Core-Exceptions-IException.html#method_getCode"
-        },                {
-            "fqsen": "\\Experience\\Core\\Exceptions\\IException\u003A\u003AgetFile\u0028\u0029",
-            "name": "getFile",
-            "summary": "",
-            "url": "classes/Experience-Core-Exceptions-IException.html#method_getFile"
-        },                {
-            "fqsen": "\\Experience\\Core\\Exceptions\\IException\u003A\u003AgetLine\u0028\u0029",
-            "name": "getLine",
-            "summary": "",
-            "url": "classes/Experience-Core-Exceptions-IException.html#method_getLine"
-        },                {
-            "fqsen": "\\Experience\\Core\\Exceptions\\IException\u003A\u003AgetTrace\u0028\u0029",
-            "name": "getTrace",
-            "summary": "",
-            "url": "classes/Experience-Core-Exceptions-IException.html#method_getTrace"
-        },                {
-            "fqsen": "\\Experience\\Core\\Exceptions\\IException\u003A\u003AgetTraceAsString\u0028\u0029",
-            "name": "getTraceAsString",
-            "summary": "",
-            "url": "classes/Experience-Core-Exceptions-IException.html#method_getTraceAsString"
-        },                {
-            "fqsen": "\\Experience\\Core\\Exceptions\\IException\u003A\u003A__toString\u0028\u0029",
-            "name": "__toString",
-            "summary": "",
-            "url": "classes/Experience-Core-Exceptions-IException.html#method___toString"
-        },                {
-            "fqsen": "\\Experience\\Core\\Exceptions\\IException\u003A\u003A__construct\u0028\u0029",
-            "name": "__construct",
-            "summary": "",
-            "url": "classes/Experience-Core-Exceptions-IException.html#method___construct"
-        },                {
             "fqsen": "\\Experience\\Core\\Exceptions\\EExceptionManager",
             "name": "EExceptionManager",
             "summary": "Questa\u0020classe\u0020permette\u0020di\u0020definire\u0020e\u0020lanciare\u0020eccesioni\u0020personalizzate",
