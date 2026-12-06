@@ -36,41 +36,12 @@
 
     namespace Experience\Core\Exceptions;
 
-    /**
-     * Interfaccia generica per le eccezioni basata sulla interfaccia
-     * prevista dal linguaggio PHP
-     *
-     * @author Luca Liscio <lucliscio@h0model.org>
-     * @version 0.0.1
-     * @copyright &copy;2016-2026 HZKnight
-     * @license http://www.gnu.org/licenses/agpl-3.0.html GNU/AGPL3
-     *
-     * @package eXperience
-     * @subpackage Core\Exceptions
-     *
-     * @filesource
-     */
-    interface IException
-    {
-        /* Protected methods inherited from Exception class */
-        public function getMessage();                 // Exception message
-        public function getCode();                    // User-defined Exception code
-        public function getFile();                    // Source filename
-        public function getLine();                    // Source line
-        public function getTrace();                   // An array of the backtrace()
-        public function getTraceAsString();           // Formated string of trace
-
-        /* Overrideable methods inherited from Exception class */
-        public function __toString();                 // formated string for display
-        public function __construct($message = null, $code = 0);
-    }
-
 
     /**
      * Eccezione generica per Experience
      *
      * @author  Luca Liscio <lucliscio@h0model.org>
-     * @version 0.0.4
+     * @version 0.0.6
      * @copyright &copy;2020-2026 HZKnight
      * @license http://www.gnu.org/licenses/agpl-3.0.html GNU/AGPL3
      *
@@ -79,14 +50,14 @@
      *
      * @filesource
      */
-    class EException extends \Exception implements IException
+    class EException extends \Exception
     {
         protected $message = "";                      // Exception message
         protected $code    = 0;                       // User-defined exception code
         protected string $file;                       // Source filename of exception
         protected int $line;                          // Source line of exception
-        private  $internalCode = "E000";              // Internal code for exception
-        private  $name = "EException";                // Name of the exception
+        private  string $internalCode = "E000";              // Internal code for exception
+        private  string $name = "EException";                // Name of the exception
         
         /**
          * Constructor
@@ -128,7 +99,7 @@
          *
          * @param string $code
          */
-        public function setInternalCode($code){
+        public function setInternalCode(string $code): void{
             $this->internalCode = $code;
         }
 
@@ -137,15 +108,15 @@
          *
          * @return string
          */
-        public function getInternalCode(){
+        public function getInternalCode(): string{
             return $this->internalCode;
         }
 
-        public function getName(){
+        public function getName(): string{
             return $this->name;
         }
 
-        public function setName($name){
+        public function setName(string $name): void{
             $this->name = $name;
         }
 
