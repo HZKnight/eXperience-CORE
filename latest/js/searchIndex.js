@@ -101,11 +101,6 @@ Search.appendIndex(
             "summary": "",
             "url": "classes/Experience-Core-Exceptions-EException.html#property_message"
         },                {
-            "fqsen": "\\Experience\\Core\\Exceptions\\EException\u003A\u003A\u0024code",
-            "name": "code",
-            "summary": "",
-            "url": "classes/Experience-Core-Exceptions-EException.html#property_code"
-        },                {
             "fqsen": "\\Experience\\Core\\Exceptions\\EException\u003A\u003A\u0024file",
             "name": "file",
             "summary": "",
