@@ -64,7 +64,7 @@
          * @param string $message Error Message
          * @param string $code Error Code
          */
-        public function __construct(string $name = "EException", $message = null, int|string $code = 0, string $internalCode = "E000"){
+        public function __construct(string $name = "EException", $message = null, int $code = 0, string $internalCode = "E000"){
             // if message in null use message
             if (!$message) {
                 $message = dgettext("ELang",'Unknown exception');
@@ -88,7 +88,7 @@
          *
          * @param array $vars
          */
-        public function prepare(array $vars){
+        public function prepare(array $vars): void{
             $this->message = strtr($this->message, $vars);
         }
 
