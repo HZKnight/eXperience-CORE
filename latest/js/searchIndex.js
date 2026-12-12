@@ -158,7 +158,7 @@ Search.appendIndex(
         },                {
             "fqsen": "\\Experience\\Core\\Exceptions\\EExceptionManager\u003A\u003A\u0024registry",
             "name": "registry",
-            "summary": "",
+            "summary": "Exceptions\u0020registry",
             "url": "classes/Experience-Core-Exceptions-EExceptionManager.html#property_registry"
         },                {
             "fqsen": "\\Experience\\Core\\Io\\Dbal\\Driver\\BaseAdapter",
