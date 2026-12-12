@@ -57,7 +57,12 @@
 
     class EExceptionManager {
 
-        private static $instance;
+        private static EExceptionManager $instance;
+
+        /**
+         * Exceptions registry
+         * @var array<string, EException> $registry
+         */
         private static array $registry = [];
 
         /**
