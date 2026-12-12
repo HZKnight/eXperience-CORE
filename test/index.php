@@ -47,6 +47,8 @@
      * @filesource
      */
 
+    $start = microtime();
+
     require_once "../src/eautoloader.class.php";
     require_once "environment/vendor/RainTpl/rain.tpl.class.php";
 
@@ -450,6 +452,12 @@
 
         $view->assign('db_error', $db_error);
         $view->draw("body");
+
+        settype($start, "float");
+		$now = microtime();
+		settype($now, "float");
+
+        $view->assign("time", number_format($now-$start, 4, ',', '.'));
 
         $view->draw("footer");
 

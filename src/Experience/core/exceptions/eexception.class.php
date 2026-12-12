@@ -53,11 +53,10 @@
     class EException extends \Exception
     {
         protected $message = "";                      // Exception message
-        protected $code    = 0;                       // User-defined exception code
         protected string $file;                       // Source filename of exception
         protected int $line;                          // Source line of exception
-        private  string $internalCode = "E000";              // Internal code for exception
-        private  string $name = "EException";                // Name of the exception
+        private  string $internalCode = "E000";       // Internal code for exception
+        private  string $name = "EException";         // Name of the exception
         
         /**
          * Constructor
@@ -65,8 +64,7 @@
          * @param string $message Error Message
          * @param string $code Error Code
          */
-        public function __construct($name = "EException", $message = null, $code = 0, $internalCode = "E000")
-        {
+        public function __construct(string $name = "EException", $message = null, int|string $code = 0, string $internalCode = "E000"){
             // if message in null use message
             if (!$message) {
                 $message = dgettext("ELang",'Unknown exception');

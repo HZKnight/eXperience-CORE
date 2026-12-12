@@ -17,6 +17,16 @@ body {
     text-transform: uppercase;
 }
 
+.small {
+    font-size: .775em !important;
+}
+
+footer {
+    padding-top: 15px;
+    border-top: 1px solid rgb(195 189 189 / 60%);
+    text-align: center;
+}
+
 .uk-navbar-container {
     background-color: #194466 !important;
     color: #fff !important;
@@ -39,3 +49,4 @@ body {
 .uk-card-title {
     color: #194466 !important;
 }
+
