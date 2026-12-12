@@ -62,7 +62,7 @@
          * Constructor
          *
          * @param string $message Error Message
-         * @param string $code Error Code
+         * @param int $code Error Code
          */
         public function __construct(string $name = "EException", $message = null, int $code = 0, string $internalCode = "E000"){
             // if message in null use message
@@ -86,7 +86,8 @@
         /**
          * Set variables in error message
          *
-         * @param array $vars
+         * @param array<mixed> $vars
+         * @return void
          */
         public function prepare(array $vars): void{
             $this->message = strtr($this->message, $vars);
@@ -96,6 +97,7 @@
          * Set internal code
          *
          * @param string $code
+         * @return void
          */
         public function setInternalCode(string $code): void{
             $this->internalCode = $code;
