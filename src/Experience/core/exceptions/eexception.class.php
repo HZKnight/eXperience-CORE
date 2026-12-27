@@ -61,8 +61,10 @@
         /**
          * Constructor
          *
-         * @param string $message Error Message
-         * @param int $code Error Code
+         * @param string $name
+         * @param mixed $message
+         * @param int $code
+         * @param string $internalCode
          */
         public function __construct(string $name = "EException", $message = null, int $code = 0, string $internalCode = "E000"){
             // if message in null use message

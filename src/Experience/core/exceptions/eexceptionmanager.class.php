@@ -61,7 +61,7 @@
 
         /**
          * Exceptions registry
-         * @var array<string, EException> $registry
+         * @var array<string>, EException> $registry
          */
         private static array $registry = [];
 
@@ -116,7 +116,7 @@
         /**
          * Return exceptions list
          *
-         * @return array
+         * @return array<string>
          */
         public function getExceptionList(): array {
             return array_keys(self::$registry);
