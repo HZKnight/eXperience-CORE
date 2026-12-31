@@ -62,13 +62,13 @@
          * Constructor
          *
          * @param string $name
-         * @param mixed $message
+         * @param string $message
          * @param int $code
          * @param string $internalCode
          */
-        public function __construct(string $name = "EException", $message = null, int $code = 0, string $internalCode = "E000"){
+        public function __construct(string $name = "EException", string $message = "", int $code = 0, string $internalCode = "E000"){
             // if message in null use message
-            if (!$message) {
+            if ($message === "") {
                 $message = dgettext("ELang",'Unknown exception');
             }
 
